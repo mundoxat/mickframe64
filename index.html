@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mick xatframe</title>
+    <link rel="icon" href="https://xat.com/content/web/R00227/img/favicon-32x32.png" sizes="32x32" type="image/png">
+    <!-- Importación de fuentes Kawaii de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pastel-pink: #ffd1dc;
+            --hot-pink: #ff69b4;
+            --deep-pink: #d43f8d;
+            --glow-purple: #bf40bf;
+            --accent-color: #ff85a2;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--pastel-pink);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            font-family: 'Fredoka', sans-serif;
+            overflow-x: hidden;
+            /* Fondo con sutil patrón de lunares */
+            background-image: radial-gradient(#ffb6c1 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        /* Contenedor principal */
+        .container {
+            text-align: center;
+            padding: 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* Título Nanadoll mejorado para mayor legibilidad */
+        .title {
+            font-family: 'Cherry Bomb One', cursive;
+            font-size: 6rem; /* Un poco más grande */
+            margin-bottom: 30px;
+            background: linear-gradient(to bottom, #fff 30%, var(--hot-pink) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            
+            /* Borde blanco para que resalte sobre el fondo */
+            -webkit-text-stroke: 3px white;
+            
+            /* Efecto 3D reforzado con colores más oscuros abajo */
+            text-shadow: 
+                0 1px 0 #ff85a2,
+                0 2px 0 #ff85a2,
+                0 3px 0 #ff85a2,
+                0 4px 0 #ff85a2,
+                0 5px 0 #ff85a2,
+                0 6px 0 var(--deep-pink), /* Base más oscura para profundidad */
+                0 8px 15px rgba(212, 63, 141, 0.4), /* Sombra proyectada */
+                0 0 20px rgba(255, 255, 255, 0.8); /* Glow exterior blanco */
+            
+            animation: float 3s ease-in-out infinite;
+            filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+        }
+
+        /* Recuadro de la imagen con Glow Púrpura intenso */
+        .image-box {
+            display: inline-block;
+            background: white;
+            padding: 12px;
+            border-radius: 25px;
+            border: 6px solid white;
+            box-shadow: 0 0 35px rgba(255, 255, 255, 1), 
+                        0 0 30px var(--glow-purple),
+                        0 0 50px rgba(191, 64, 191, 0.6);
+            transition: transform 0.3s ease;
+            line-height: 0;
+            margin: 10px 0;
+        }
+
+        .image-box:hover {
+            transform: scale(1.05) rotate(-2deg);
+        }
+
+        .image-box img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            display: block;
+        }
+
+        /* Texto inferior */
+        .footer-text {
+            margin-top: 40px;
+            font-family: 'Cherry Bomb One', cursive;
+            font-size: 2.8rem;
+            color: white;
+            -webkit-text-stroke: 1.5px var(--deep-pink); /* Borde para el texto inferior también */
+            text-shadow: 4px 4px 0px var(--hot-pink), 
+                         0 0 20px rgba(255, 255, 255, 0.6);
+            letter-spacing: 2px;
+            animation: pulse 2s infinite;
+        }
+
+        /* Decoraciones flotantes */
+        .decor {
+            position: fixed;
+            pointer-events: none;
+            z-index: -1;
+            font-size: 2.5rem;
+            animation: drift 5s infinite ease-in-out;
+            opacity: 0.7;
+        }
+
+        /* Animaciones */
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(1deg); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes drift {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(15px, -25px) rotate(15deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .title { font-size: 3.5rem; -webkit-text-stroke: 2px white; }
+            .footer-text { font-size: 1.8rem; }
+            .image-box { width: 85%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Elementos decorativos flotantes -->
+    <div class="decor" style="top: 10%; left: 10%;">✨</div>
+    <div class="decor" style="top: 20%; right: 15%; animation-delay: 1s;">🌸</div>
+    <div class="decor" style="bottom: 15%; left: 20%; animation-delay: 2s;">💖</div>
+    <div class="decor" style="bottom: 25%; right: 10%; animation-delay: 1.5s;">🎀</div>
+    <div class="decor" style="top: 45%; left: 5%;">⭐</div>
+
+    <div class="container">
+        <!-- Título con resaltado mejorado -->
+        <h1 class="title">Mick</h1>
+
+        <!-- Recuadro con nueva imagen y glow púrpura -->
+        <div class="image-box">
+            <img src="https://i.ibb.co/HDg3v17C/giphy-6.gif" alt="Mick GIF" onerror="this.src='https://via.placeholder.com/400?text=Kawaii+GIF+Missing'">
+        </div>
+
+        <!-- Texto divertido -->
+        <p class="footer-text">Quote:I will not give up!</p>
+    </div>
+
+</body>
+</html>
